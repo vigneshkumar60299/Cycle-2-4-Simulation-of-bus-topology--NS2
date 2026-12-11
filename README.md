@@ -78,9 +78,9 @@ $ns at 4.5 "$cbr0 stop"
 $ns at 5.0 "finish" 
 $ns run
 ```
-##OUTPUT
+## OUTPUT
 <img width="1335" height="790" alt="image" src="https://github.com/user-attachments/assets/156096b1-5d1e-4ebc-b07c-b666496f9482" />
 
-##RESULT
+## RESULT
 The simulation successfully demonstrates a bus topology setup and data transmission using NS2.
 
